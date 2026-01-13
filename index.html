@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+    <body>
+        <div id="container">
+            <h1 id="title">WealthAnchorage Bank</h1>
+            <img class="bank-logo" src="Images/WAB-logo-2.jpeg" alt="WealthAnchorage Bank logo" >
+            <p id="description">Thank you for choosing WealthAnchorage Bank today. We kindly invite you to participate in a brief survey to help us improve our services for you and our other valued customers.</p>
+            <form id="survey-form">
+                <div class="info-container">
+                    <div>
+                        <label>Full Name<input id="name" type="text" required placeholder="enter full name" /></label>
+                    </div>
+                    <div>
+                        <label>Email<input id="email" type="email" required placeholder="enter email" /></label>
+                    </div>
+                    <div>
+                        <label>Member Account<input id="account" type="number" required min="0" max="99999999" placeholder="enter account number" /></label>
+                    </div>
+                </div>
+                <!-- Recommend Section -->
+                <div class="recommend-container">
+                    <h3>Would you recommend WealthAnchorage Bank to your family and friends?</h3>
+                    <label>
+                        <select id="dropdown">
+                            <option>Please select one</option>
+                            <option>Yes</option>
+                            <option>No</option>
+                            <option>Prefer not to say.</option>
+                        </select>
+                    </label>
+                </div>
+                <br />
+                <!-- Rating Section -->
+                <div class="rating-container">
+                <h3>Please provide us with your rating on a scale from 1 to 5:</h3>
+                    <ol>
+                        <li>1 – Very Poor</li>
+                        <li>2 – Poor</li>
+                        <li>3 - Neutral</li>
+                        <li>4 - Satisfied</li>
+                        <li>5 - Excellent</li>
+                    </ol>
+                </div>
+                <hr>
+                <!-- Questionnaire Section 1 -->
+                <div class="Question">
+                      <p>Were you welcomed or acknowledged by our tellers or managers?</p>
+                </div>
+                    <div class="btn-container">
+                        <div class="btn-radio-group">
+                            <label><input type="radio" name="q-1" value="radio" />Very Poor</label>
+                        </div>
+                        <div class="btn-radio-group">
+                            <label><input type="radio" name="q-1" value="radio" />Poor</label>
+                        </div>
+                        <div class="btn-radio-group">
+                            <label><input type="radio" name="q-1"  value="radio" />Neutral</label>
+                        </div>
+                        <div class="btn-radio-group">
+                            <label><input type="radio" name="q-1"  value="radio" />Satisfied</label>
+                        </div>
+                        <div class="btn-radio-group">
+                            <label><input type="radio" name="q-1"  value="radio" />Excellent</label>
+                        </div>
+                    </div>
+                <hr>
+                <!-- Questionnaire Section 2 -->
+                <div class="Question">
+                    <p>Were we efficient enough with managing your business affairs in a timely manner?</p>
+                </div>
+                <div class="btn-container">
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-2" value="radio" />Very Poor</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-2" value="radio" />Poor</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-2"  value="radio" />Neutral</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-2"  value="radio" />Satisfied</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-2"  value="radio" />Most Satisfied</label>
+                    </div>
+                </div>
+                <hr>
+                <!-- Questionnaire Section 3 -->
+                <div class="Question">
+                    <p>How would you rate the professionalism of our bank tellers?</p>
+                </div>
+                <div class="btn-container">
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-3" value="radio" />Very Poor</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-3" value="radio" />Poor</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-3"  value="radio" />Neutral</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-3"  value="radio" />Satisfied</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-3"  value="radio" />Most Satisfied</label>
+                    </div>
+                </div>
+                <hr>
+                <!-- Questionnaire Section 4 -->
+                <div class="Question">
+                    <p>Did our level of cleanliness meet your expectations?</p>
+                </div>
+                <div class="btn-container">
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-4" value="radio" />Very Poor</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-4" value="radio" />Poor</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-4"  value="radio" />Neutral</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-4"  value="radio" />Satisfied</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-4"  value="radio" />Most Satisfied</label>
+                    </div>
+                </div>
+                <hr>
+                <!-- Questionnaire Section 5 -->
+                <div class="Question">
+                    <p>Were our bank tellers knowledgeable in providing information on our products and services?</p>
+                </div>
+                <div class="btn-container">
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-5" value="radio" />Very Poor</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-5" value="radio" />Poor</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-5"  value="radio" />Neutral</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-5"  value="radio" />Satisfied</label>
+                    </div>
+                    <div class="btn-radio-group">
+                        <label><input type="radio" name="q-5"  value="radio" />Excellent</label>
+                    </div>
+                </div>
+                <hr>
+                <!-- Textarea Box Section -->
+                <div>
+                    <p class="Question">We invite you to share your thoughts or any concerns in the comment box provided below.</p>
+                    <label><textarea class="textarea-box" placeholder="WealthAnchorage Bank is the best!"></textarea></label>
+                </div>
+                <input id="submit" type="Submit" />
+            </form>
+        </div>
+    </body>
+</html>

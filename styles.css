@@ -1,0 +1,136 @@
+body {
+    font-family: "Noto Sans Display", Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #ECEBE4;
+    text-align: center;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    background-color: #373E78;
+    border-radius: 20px;
+    color: white;
+    margin: 97px 855px;
+    overflow: hidden;
+    min-width: 8 00px;
+    max-width: 1000px;
+}
+
+#title {
+    font-family: "DM Serif Text", sans-serif;
+    text-align: center;
+    font-size: 45px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 50px;
+    color: black;
+    background-color: white;
+}
+
+.bank-logo {
+    margin-left: 648px;
+    margin-top: -113px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+#description {
+    text-align: center;
+    font-family: "Noto Sans Display", sans-serif;
+    font-size: 20px;
+    margin: 35px;
+}
+
+#survey-form {
+    display: block;
+    flex-direction: column;
+}
+
+.info-container {
+    display: flex;
+}
+
+#name{
+    padding: 5px 20px;
+    margin: 10px;
+}
+
+#email {
+    padding: 5px  20px;
+    margin: 10px;
+}
+
+#account {
+    margin: 10px;
+    padding: 5px 30px;
+}
+
+ .recommend-container {
+     margin: 10px;
+     padding: 12px;
+     font-size: 20px;
+ }
+
+ .recommend-container h3 {
+     font-weight: normal;
+ }
+
+#dropdown {
+     margin: 3px;
+     padding: 7px 20px;
+}
+
+
+.rating-container {
+    margin: 12px;
+    padding: 8px;
+    font-size: 20px;
+}
+
+.rating-container h3 {
+    font-weight: normal;
+}
+
+ol {
+  list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+li {
+    list-style-position: inside;
+    padding: 10px;
+}
+
+ .Question {
+    font-size: 20px;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    margin: 25px;
+}
+
+.btn-radio-group {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 12px;
+    font-size: 17px;
+}
+
+.textarea-box {
+    margin: 12px;
+    padding: 10px;
+    font-size: 22px;
+}
+
+
+#submit {
+    margin: 20px;
+}
+
