@@ -10,10 +10,16 @@ body {
     background-color: #373E78;
     border-radius: 20px;
     color: white;
-    margin: 97px 855px;
+    margin: 97px auto;
+    width: 90%;
     overflow: hidden;
-    min-width: 8 00px;
+    min-width: 320px;
     max-width: 1000px;
+}
+
+.title-wrap {
+    position: relative;
+    margin: 50px;
 }
 
 #title {
@@ -21,15 +27,17 @@ body {
     text-align: center;
     font-size: 45px;
     border: 2px solid black;
-    border-radius: 20px;
-    margin: 50px;
+    border-radius: 25px;
+    margin: 0;
     color: black;
     background-color: white;
 }
 
 .bank-logo {
-    margin-left: 648px;
-    margin-top: -113px;
+    position: absolute;
+    top: 50%;
+    right: 25px;
+    transform: translateY(-50%);
     width: 60px;
     height: 60px;
     border-radius: 50%;
@@ -50,6 +58,8 @@ body {
 
 .info-container {
     display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 #name{
@@ -134,3 +144,34 @@ li {
     margin: 20px;
 }
 
+/* Responsive adjustments */
+@media screen and (max-width: 600px) {
+    .title-wrap {
+        margin: 25px;
+    }
+
+    #title {
+        font-size: 28px;
+        padding: 10px;
+    }
+
+    .bank-logo {
+        position: static;
+        transform: none;
+        display: block;
+        margin: 10px auto 0;
+    }
+
+    .info-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    ol {
+        flex-wrap: wrap;
+    }
+
+    .btn-container {
+        flex-wrap: wrap;
+    }
+}
